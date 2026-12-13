@@ -55,6 +55,7 @@ public class CreditCardProcessorTest {
         Assert.assertEquals("JCB", processor.getCardType("35111111111111111"));
         Assert.assertEquals("JCB", processor.getCardType("351111111111111111"));
         Assert.assertEquals("JCB", processor.getCardType("3511111111111111111"));
+        System.out.println(processor.getCardType("3511111111111111111"));
     }
 
 }
