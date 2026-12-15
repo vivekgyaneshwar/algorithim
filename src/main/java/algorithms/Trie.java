@@ -105,4 +105,21 @@ public class Trie {
 
         return t;
     }
+
+    public void printTrie() {
+        printTrie(root, new StringBuilder());
+    }
+
+    private void printTrie(TrieNode node, StringBuilder prefix) {
+        if (node.isWholeWord) {
+            System.out.println(prefix.toString());
+        }
+
+        for (Map.Entry<Character, TrieNode> entry : node.children.entrySet()) {
+            prefix.append(entry.getKey());
+            printTrie(entry.getValue(), prefix);
+            prefix.deleteCharAt(prefix.length() - 1);
+        }
+    }
+
 }

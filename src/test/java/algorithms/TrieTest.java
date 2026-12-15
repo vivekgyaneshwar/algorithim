@@ -23,11 +23,12 @@ public class TrieTest {
         trie.insert("trie");
         trie.insert("tried");
         trie.insert("try");
-
+    
         Assert.assertTrue(trie.contains("try"));
         Assert.assertTrue(trie.startsWith("tr"));
 
         trie.insert("Canada");
+        trie.printTrie();
         Assert.assertTrue(trie.startsWith("C"));
         Assert.assertTrue(trie.startsWith("Ca"));
         Assert.assertTrue(trie.startsWith("Can"));
