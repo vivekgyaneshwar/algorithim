@@ -100,4 +100,14 @@ public class HashTable {
         }
         return hashTableStr.toString();
     }
+
+    public void print() {
+        for (HashEntry entry : data) {
+            HashEntry current = entry;
+            while (current != null) {
+                System.out.println(current.key + " : " + current.value);
+                current = current.next;
+            }
+        }
+    }
 }

@@ -27,7 +27,7 @@ public class HashTableTest {
         Assert.assertEquals("521-9655", hashTable.get("Sandra Dee"));
         Assert.assertEquals("418-4165", hashTable.get("Ted Baker"));
         Assert.assertEquals(null, hashTable.get("Tim Lee"));
-
+        hashTable.print();
         hashTable.toString();
     }
 
@@ -43,7 +43,7 @@ public class HashTableTest {
         // these keys will collide
         hashTable.put("John Smith", "521-1234");
         hashTable.put("Sandra Dee", "521-9655");
-
+        hashTable.print();
         Assert.assertEquals("521-1234", hashTable.get("John Smith"));
         Assert.assertEquals("521-9655", hashTable.get("Sandra Dee"));
         Assert.assertEquals(null, hashTable.get("Tim Lee"));

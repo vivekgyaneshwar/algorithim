@@ -59,7 +59,7 @@ public class LinkedListTest {
         Assert.assertEquals(0, linkedList.size());
         linkedList.addBack(1);
         Assert.assertEquals(1, linkedList.size());
-        //linkedList.addBack(2);
+        linkedList.addBack(2);
         Assert.assertEquals(2, linkedList.size());
         System.out.println("after inserts");
         linkedList.print();
@@ -87,9 +87,11 @@ public class LinkedListTest {
         linkedList.addBack(1);
         linkedList.addBack(2);
         linkedList.addBack(3);
+        linkedList.print();
         //TODO 1->2->3-->null
         linkedList.deleteValue(2);
         //TODO 1-->3-->null
+        linkedList.print();
         Assert.assertEquals(2, linkedList.size());
         Assert.assertEquals(1, linkedList.getFirst());
         Assert.assertEquals(3, linkedList.getLast());
