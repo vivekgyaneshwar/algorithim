@@ -53,4 +53,12 @@ public class Queue {
 
         return data;
     }
+
+    public void print() {
+        Node current = head;
+        while (current != null) {
+            System.out.println(current.data);
+            current = current.next;
+        }
+    }
 }

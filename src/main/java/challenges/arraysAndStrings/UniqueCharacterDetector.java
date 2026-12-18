@@ -22,10 +22,12 @@ public class UniqueCharacterDetector {
         for (int i = 0; i < text.length(); i++) {
             int val = text.charAt(i); // char can be int
             if (char_set[val]) { // Already found
+                System.out.println(java.util.Arrays.toString(char_set));
                 return false;
             }
             char_set[val] = true;
         }
+        // System.out.println(java.util.Arrays.toString(char_set));
         return true;
     }
 

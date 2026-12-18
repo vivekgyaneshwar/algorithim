@@ -61,4 +61,23 @@ public class MinStack {
         return head.min;
     }
 
+    public void print() {
+        StringBuilder output = new StringBuilder();
+        Node current = head;
+
+        while (current != null) {
+            if (output.length() > 0) {
+                output.append(", ");
+            }
+            output.append(current.data);
+            current = current.next;
+        }
+
+        if (head != null) {
+            //output.append(", ").append(head.min);
+        }
+
+        System.out.println(output);
+    }
+
 }

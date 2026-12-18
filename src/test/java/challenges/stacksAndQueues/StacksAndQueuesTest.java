@@ -27,10 +27,13 @@ public class StacksAndQueuesTest {
         minStack.push(6);
         minStack.push(3);
         minStack.push(7);
+        minStack.print();
         Assert.assertEquals(3, minStack.min());
         minStack.pop();
+        minStack.print();
         Assert.assertEquals(3, minStack.min());
         minStack.pop();
+        minStack.print();
         Assert.assertEquals(5, minStack.min());
     }
 
@@ -65,9 +68,14 @@ public class StacksAndQueuesTest {
         queue.add(2);
         queue.add(3);
         Assert.assertEquals(1,queue.peek());
+        queue.print();
+        System.out.println("Removing elements");
         queue.remove();
+        queue.print();
+        System.out.println("Removing elements");
         Assert.assertEquals(2,queue.peek());
         queue.remove();
+        queue.print();
         Assert.assertEquals(3,queue.peek());
     }
 
